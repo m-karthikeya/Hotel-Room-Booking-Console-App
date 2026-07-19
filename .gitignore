@@ -1,0 +1,14 @@
+# Compiled Java class files
+*.class
+bin/
+
+# VS Code and Eclipse hidden project files
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+
+# OS specific files
+.DS_Store
+Thumbs.db
